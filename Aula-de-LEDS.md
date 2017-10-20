@@ -15,11 +15,11 @@
 
    Basicamente, o Arduino trabalha com dois tipos de sinais. O sinal digital e o analógico. Existem variações,como o PWM, mas não vem ao caso por enquanto. 
 
-   O sinal digital possui apenas 2 estados: 1 (HIGH - LIGADO) ou 0 (LOW - DESLIGADO), desse modo, quando o sinal for 1, toda a tensão é aplicada no circuito. Caso contrário o sinal é 0, portanto, não há tensão e corrente. 
+   O **sinal digital** possui apenas 2 estados: 1 (HIGH - LIGADO) ou 0 (LOW - DESLIGADO), desse modo, quando o sinal for 1, toda a tensão é aplicada no circuito. Caso contrário o sinal é 0, portanto, não há tensão e corrente. 
 
-     O sinal analógico possui 256 estados no Arduino, ele pode variar de 0 a 255, assim, temos que o 0 é equivalente a 0% do sinal e 255  é  igual a 100%.
+   O **sinal analógico** possui 256 estados no Arduino, ele pode variar de 0 a 255, assim, temos que o 0 é equivalente a 0% do sinal e 255  é  igual a 100%.
 
-      Ambos os sinais tem suas vantagens e desvantagens, não há melhor, entretanto algumas situações podem inviabilizar o uso de um, que pode ser muito mais viável em outra situação distinta e vice-versa.
+   Ambos os sinais tem suas vantagens e desvantagens, não há melhor, entretanto algumas situações podem inviabilizar o uso de um, que pode ser muito mais viável em outra situação distinta e vice-versa.
 
 
 
@@ -49,54 +49,30 @@ Depois, devemos selecionar a porta USB, para isso selecionamos a opção Ferrame
 
   Códigos são bastante diferente uns dos outros, eles indicam como você quer que o Arduino se comporte, entretanto todos os códigos para Arduino possuem algo em comum. Vejamos a seguir.
 
-   Quando abrimos um novo arquivo, nele já estão contidas duas estruturas chamadas de funções, são elas, Void setup() e Void loop(). Todos os códigos feitos para Arduino usam essas duas estruturas.
+  Quando abrimos um novo arquivo, nele já estão contidas duas estruturas chamadas de funções, são elas, Void setup() e Void loop(). Todos os códigos feitos para Arduino usam essas duas estruturas.
 
-    Void setup() , nesta função declaramos as portas de entrada e saída que usaremos.
+  **Void setup()** , nesta função declaramos as portas de entrada e saída que usaremos.
 
-    Void loop() , nesta outra, criamos o comportamento da placa que se repetirá infinitas vezes ou até pararmos.
+  **Void loop()** , nesta outra, criamos o comportamento da placa que se repetirá infinitas vezes ou até pararmos.
 
-    Ainda podemos declarar o uso de bibliotecas e variáveis globais em cima do Void setup().
+  Ainda podemos declarar o uso de bibliotecas e variáveis globais em cima do Void setup().
 
+  [Podemos ver um exemplo neste link ](https://gist.github.com/willcribeiro/47ec9b170e170bccfcfda0acea892bad)
 
-`//Certifique-se de abrir e fechar com “ { “e “ } ” e terminar cada linha usada com “ ; “ .
-        int led = 13;                             // O valor 13 está atribuído a variável led.
-             Void setup()
-                               {                                   //início so setup
-              pinMode(led,OUTPUT); //Declaramos que a porta 13 é uma saída.    
-         }                                      //fim do setup
+  Observe ainda, que há outros termos no nosso código. Vamos entender o que cada um faz.
 
-        Void loop()
-        {                     // início do loop                                           
-                                   digitalWrite(led,HIGH); //Porta 13 emite sinal ALTO/LIGA.                
-            delay(1000);                       //Intervalo de 1 segundo, antes de seguir.
-            digitalWrite(led,LOW);//Porta 13 emite sinal BAIXO/DESLIGA.       
-            delay(1000);                    //Intervalo de 1 segundo, antes de seguir.   
-}                 // repete o loop
-                           
-`
+   O **pinMode()** , é uma função que diz ao Arduino qual porta está sendo usada e se ela é de entrada (**INPUT**) ou saída (**OUTPUT**) , ainda há variações de entrada e saída como **INPUT_PULLUP**, mas não vamos nos atentar nisto agora. 
 
-Observe ainda, que há outros termos no nosso código. Vamos entender o que cada um faz.
-
-O **pinMode()** , é uma função que diz ao Arduino qual porta está sendo usada e se ela é de entrada (**INPUT**) ou saída (**OUTPUT**) , ainda há variações de entrada e saída como **INPUT_PULLUP**, mas não vamos nos atentar nisto agora. 
-
-O **digitalWrite()** , emite pulso a porta  de forma digital. Lembre-se que a porta digital possui apenas 2 estados , **HIGH** ou **LOW**.
+  O **digitalWrite()** , emite pulso a porta  de forma digital. Lembre-se que a porta digital possui apenas 2 estados , **HIGH** ou **LOW**.
 
 O **delay()** ,essa função recebe o valor do tempo em **milisegundos**   e cria intervalos com essa duração.
 
 Resumindo, **pinMode(porta,comportamento)**, **digitalWrite(porta,estado)**,**Delay(tempo)**
 
-Resumindo,
-`pinMode(porta,comportamento) 
-
-digitalWrite(porta,estado) 
-
-delay(tempo) 
-
-`
 
 ## 3. ELETRÔNICA BÁSICA
 
-    A eletrônica é uma outra parte fundamental do nosso curso. Se o código é a “mente’, os circuitos são o “corpo” dos nossos projetos. Nas seções seguintes iremos conhecer alguns elementos eletrônicos e noções básicas de circuito.
+  A eletrônica é uma outra parte fundamental do nosso curso. Se o código é a “mente’, os circuitos são o “corpo” dos nossos projetos. Nas seções seguintes iremos conhecer alguns elementos eletrônicos e noções básicas de circuito.
 
 
 ### 3.1. COMPONENTES ELETRÔNICOS
@@ -114,7 +90,7 @@ Os **Resistores** , são elementos resistivos usados para regular a tensão e co
 
 <a href="http://ibb.co/dr9G36"><img src="http://thumb.ibb.co/dr9G36/857c44a3398e77295801d6f0daeeeb70.jpg" alt="857c44a3398e77295801d6f0daeeeb70" border="0"></a>
 
-O **LED**    - Light Emission Diode , é um diodo emissor de luz ,ou seja, um componente que só permite a passagem de corrente por um caminho.    
+O **LED - Light Emission Diode** , é um diodo emissor de luz ,ou seja, um componente que só permite a passagem de corrente por um caminho.    
 
 <a href="http://ibb.co/mw2KO6"><img src="http://thumb.ibb.co/mw2KO6/LEDrainbow.jpg" alt="LEDrainbow" border="0"></a>
 
