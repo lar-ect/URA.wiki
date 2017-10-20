@@ -5,7 +5,7 @@
 
 ### **1.ARDUINO** 
 
-[foto do UNO + descrição]
+![Foto do Arduino UNO ](http://ibb.co/ibYLVm)
 
   O Arduino é um Hardware Livre de placa única, usado para prototipagem eletrônica. Possui alimentação 3.3 e 5 Volts, Ground (GND), porta USB, 14 entradas/saídas digitais, dentre eles 6 também são PWM (Pulse Width Modulation) e há ainda mais 6 entradas/saídas analógicas,  totalizando 20.  
     Para as atividades iniciais vamos nos concentrar apenas nas portas digitais, que estão indicados na placa de 0 a 13, entretanto não devemos usar as portas 0 e 1, pois  podem interferir na inicialização da placa. Estes pinos são usados apenas em projetos mais complexos. 
@@ -83,7 +83,6 @@ IMAGEM LED
 
 Os LEDs possuem 2 polos, o positivo, chamado anodo e o negativo, catodo. Sempre devemos ter em mente que a corrente passa do polo positivo para o negativo, nunca ao contrário, caso os polos sejam invertido a corrente não vai fluir o circuito ficará aberto e se a tensão for muito grande o LED queimará, por isso é extremamente importante sempre associar um resistor ao LED, antes ou depois.
     
-
 
 
 
