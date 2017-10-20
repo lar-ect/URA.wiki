@@ -5,7 +5,7 @@
 
 ### **1.ARDUINO** 
 
-![Foto do Arduino UNO ](http://ibb.co/ibYLVm)
+<a href="http://ibb.co/ibYLVm"><img src="http://thumb.ibb.co/ibYLVm/download.jpg" alt="download" border="0"></a>
 
   O Arduino é um Hardware Livre de placa única, usado para prototipagem eletrônica. Possui alimentação 3.3 e 5 Volts, Ground (GND), porta USB, 14 entradas/saídas digitais, dentre eles 6 também são PWM (Pulse Width Modulation) e há ainda mais 6 entradas/saídas analógicas,  totalizando 20.  
     Para as atividades iniciais vamos nos concentrar apenas nas portas digitais, que estão indicados na placa de 0 a 13, entretanto não devemos usar as portas 0 e 1, pois  podem interferir na inicialização da placa. Estes pinos são usados apenas em projetos mais complexos. 
@@ -30,7 +30,7 @@ Nas aulas iremos programar em C/C++, são duas linguagens que irão dar as instr
 
 ## 2.1. A IDE
 
-[Acredito que essa sessão seja melhor explicada com imagens]
+<a><img src="http://image.ibb.co/b1V636/apps_43938_13510798887551775_4304b217_d411_4397_9963_5d891b68d0f8.png" alt="apps_43938_13510798887551775_4304b217_d411_4397_9963_5d891b68d0f8" border="0"></a><br /><a target='_blank' href='http://pt.imgbb.com/'></a>
 
 ## 2.2. ELEMENTOS BÁSICOS DO CÓDIGO
 
@@ -66,23 +66,22 @@ A eletrônica é uma parte fundamental do nosso curso, se o código é a mente, 
 
 A **Protoboard** , é uma placa com furos e conexões condutoras para montagem de circuitos experimentais.
 
-                    [Imagem de uma protoboard seccionada]
+<a href="http://imgbb.com/"><img src="http://preview.ibb.co/bWbw36/figura01_protoboard.gif" alt="figura01_protoboard" border="0"></a><br /><a target='_blank' href='http://pt.imgbb.com/'></a><br />
 
 Os **Jumpers** , são fios que ligam os pontos da protoboard, basicamente são o caminho por onde a corrente passará.
-
-            [imagem de jumpers]
+picture hosting
+<a href="http://ibb.co/gPynAm"><img src="http://thumb.ibb.co/gPynAm/45040_dscn0624_400x300.jpg" alt="45040_dscn0624_400x300" border="0"></a>
 
 Os **Resistores** , são elementos resistivos usados para regular a tensão e corrente no circuito, as cores das fitas no resistor são chamadas de bandas, elas indicam o quantidade de resistência.
 
-[imagem de um resistor]
+<a href="http://ibb.co/dr9G36"><img src="http://thumb.ibb.co/dr9G36/857c44a3398e77295801d6f0daeeeb70.jpg" alt="857c44a3398e77295801d6f0daeeeb70" border="0"></a>
 
 O **LED**    - Light Emission Diode , é um diodo emissor de luz ,ou seja, um componente que só permite a passagem de corrente por um caminho.    
 
 ### 3.2. POLARIZAÇÃO DO LED
-IMAGEM LED
+<a href="http://ibb.co/mw2KO6"><img src="http://thumb.ibb.co/mw2KO6/LEDrainbow.jpg" alt="LEDrainbow" border="0"></a>
+
 
 Os LEDs possuem 2 polos, o positivo, chamado anodo e o negativo, catodo. Sempre devemos ter em mente que a corrente passa do polo positivo para o negativo, nunca ao contrário, caso os polos sejam invertido a corrente não vai fluir o circuito ficará aberto e se a tensão for muito grande o LED queimará, por isso é extremamente importante sempre associar um resistor ao LED, antes ou depois.
-    
 
-
-
+<a href="http://ibb.co/eQvjqm"><img src="http://image.ibb.co/iGPcAm/of_Led_svg.png" alt="of_Led_svg" border="0"></a><br /><a target='_blank' href='http://pt.imgbb.com/'></a><br />
