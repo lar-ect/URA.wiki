@@ -4,7 +4,7 @@
 ### **1. ESTRUTURA DE DECISÃO** 
 As estruturas de decisões são usadas para comparar sentenças e executar o conteúdo caso sejam verdadeiras.
 
-Neste guia, abordaremos o IF e ELSE.
+Neste guia, abordaremos o **IF** e **ELSE**.
 
 
  ### **1.2.  ESTRUTURA  IF**
@@ -29,12 +29,12 @@ O else é referente ao “senão” da nossa língua, ele executa o comando anex
 
 ## 2.OPERADORES LÓGICOS
 
-Operadores lógicos são muito utilizados em laços condicionais, com eles podemos moldar as condições que serão necessárias para a execução do comando. Para isso vamos estudar os 3 operadores lógicos principais: NOT, AND e OR.
+Operadores lógicos são muito utilizados em laços condicionais, com eles podemos moldar as condições que serão necessárias para a execução do comando. Para isso vamos estudar os 3 operadores lógicos principais: **NOT, AND e OR.**
 
   Lembre-se que para o if executar o comando toda a sentença entre os parênteses deve ser verdadeira, ou seja, a saída deve ser 1.
 
 ## 2.1. NOT
-NOT “ ! “ é o operador lógico mais simples de todos, sua função é inverter a saída, se é 0 ,passa a ser 1 e vice-versa. 
+NOT “ **!** “ é o operador lógico mais simples de todos, sua função é inverter a saída, se é 0 ,passa a ser 1 e vice-versa. 
 
 EX1.
 
@@ -60,7 +60,7 @@ RESULTADO: Nada será exibido na tela, a condição foi falsa “ 0 “ o if é 
 
 ## 2.2. AND
 
-   O operador AND “ && “ é bastante utilizado quando uma condição é dependente da outra, ele é utilizado para relacionar duas ou mais condições.
+   O operador **AND** “ **&&** “ é bastante utilizado quando uma condição é dependente da outra, ele é utilizado para relacionar duas ou mais condições.
 
 EX1.
 
@@ -87,7 +87,7 @@ RESULTADO: Nada será exibido na tela, a condição foi falsa “ 0 “ o if é 
 
 ## 2.2. OR
 
-O operador OR “||” é utilizado quando uma condição é independente da outra, assim como o AND ele é utilizado para relacionar duas ou mais condições.
+O operador **OR** “**||**” é utilizado quando uma condição é independente da outra, assim como o **AND** ele é utilizado para relacionar duas ou mais condições.
 
 EX1.
 
